@@ -71,8 +71,3 @@ SNo. | Roll No. | Name | Student Email | Contact No.
 </body>
 
 </html>
-SNo.	Roll No.	Name	Student Email	Contact No.
-1	1906	Aditya Jadhav	[01FE26BEC323@kletech.ac.in](mailto:01FE26BEC323@kletech.ac.in)	6361342291
-2	1903	Vijetha T	[01FE26BEC320@kletech.ac.in](mailto:01FE26BEC320@kletech.ac.in)	9632295745
-3	1904	Nayan Madar	[01FE26BEC321@kletech.ac.in](mailto:01FE26BEC321@kletech.ac.in)	9743054607
-4	1939	P J Mohit	[01FE26BEC410@kletech.ac.in](mailto:01FE26BEC410@kletech.ac.in)	9535286884
