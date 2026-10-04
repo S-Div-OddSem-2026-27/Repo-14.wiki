@@ -1,0 +1,3 @@
+# IDENTIFYING CLIENTS OBJECTIVE:
+## Problem definition Version 1.1
+The main objective is to automate the Rangoli-drawing process while preserving the traditional appearance of Rangoli. The system should produce accurate and symmetrical patterns with minimum human intervention. It should reduce the time and physical effort required for manual Rangoli drawing and provide repeatable results for the same programmed pattern. The bot should also be capable of handling different pattern shapes and sizes, maintain neat powder lines, and demonstrate the practical application of robotics in traditional Indian art.
